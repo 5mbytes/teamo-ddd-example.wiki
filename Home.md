@@ -9,3 +9,4 @@ Next steps:
 Planned changes:
 * Replace Collection with ImmutableCollection when returning data from repositories/queries
 * Date/time managers instead of helper functions
+* Optimistic Locking
